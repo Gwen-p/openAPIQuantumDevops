@@ -56,7 +56,7 @@ jobs:
          python -m compileall .
          #python -m openapi_server
       - name: Deploy Stage
-        run: curl -X POST -F 'name=codefromteacher' -F 'yaml=https://raw.githubusercontent.com/javierrome236/quantumDeployment/main/openapi_tutorial.yaml' http://quantumservicesdeployment.spilab.es:8081/docker
+        run: curl -X POST -F 'name=pythonromeuma' -F 'yaml=https://raw.githubusercontent.com/javierrome236/quantumDeployment/main/openapi_tutorial.yaml' http://quantumservicesdeployment.spilab.es:8081/docker
 
 
 
